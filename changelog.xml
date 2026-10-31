@@ -4,6 +4,36 @@
     <changelog>
         <element>pkg_devartnews</element>
         <type>package</type>
+        <version>1.2.6</version>
+
+        <fixes>
+            <item>Article and widget-metadata generation counters are language-neutral so admin bumps invalidate frontend readers</item>
+            <item>Legacy cache scrub refuses to wipe a realpath that resolves to the live shared tree</item>
+            <item>Permanent thumbnail failures write a short-lived skip marker until TTL or source mtime changes</item>
+            <item>Thumbnail cleanup resumes with a lexicographic cursor so expired files beyond the first scan window are eventually examined</item>
+        </fixes>
+
+        <change>
+            <item>Widgets list Status column uses Joomla jgrid.published icons</item>
+            <item>Thumbnail budget memoised per request; thumb cache dir gets index.html</item>
+            <item>Dashboard read-only optional idx_devart_* inventory on #__content</item>
+            <item>Runtime 1.2.2 legacy cache migration removed from the FE hot path; installer scrub retained</item>
+            <item>Behavioural PHPUnit suite and GitHub Actions for PHP 8.3/8.4/8.5</item>
+            <item>CacheGeneration extract; language-split and GD thumb behavioural tests; CI coverage text</item>
+            <item>Docs: DBA index inventory and large-site measurement protocol</item>
+            <item>PHPStan/validate auto-detect newest stable Joomla 6.x under ../joomla</item>
+        </change>
+
+        <note>
+            <item>Safe update from public 1.2.5 and earlier 1.x packages</item>
+            <item>Install or update using the full pkg_devartnews package only</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartnews</element>
+        <type>package</type>
         <version>1.2.5</version>
 
         <change>
