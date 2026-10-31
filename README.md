@@ -5,7 +5,7 @@ magazine, news, and high-performance content websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.5-orange)
+![Release](https://img.shields.io/badge/Version-1.2.6-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -152,7 +152,7 @@ This package installs:
 
 ## Installation
 
-1. Download the latest release ZIP (`pkg_devartnews_v1.2.5.zip`)
+1. Download the latest release ZIP (`pkg_devartnews_v1.2.6.zip`)
 2. Open:
 
 ```text
@@ -248,17 +248,24 @@ Not supported:
 
 ## Current Version
 
-**1.2.5**
+**1.2.6**
 
 ---
 
-## Changelog Highlights (1.2.5)
+## Changelog Highlights (1.2.6)
+
+### Fixed
+
+- Language-neutral article/widget generation cache counters (admin ↔ frontend)
+- Symlink-safe legacy cache scrub; permanent thumb-failure skip markers
+- Thumbnail cleanup cursor so expired files beyond the first scan window are cleared
 
 ### Changed
 
-- Component Options: `Thumbnails per request` fixed choices **8 / 24 / 48 / 96**
-  (default **48**) so shared hosting can lower CPU after mass thumb wipes while
-  multi-widget news portals can raise to 96
+- Widgets Status column uses Joomla published icons
+- `CacheGeneration` extract; behavioural PHPUnit + CI (PHP 8.3/8.4/8.5)
+- Dashboard read-only optional `idx_devart_*` inventory
+- PHPStan/validate auto-detect newest stable Joomla 6.x under `../joomla`
 
 See `CHANGELOG.md` and `changelog.xml` for the full public history.
 
