@@ -1,12 +1,12 @@
-# DevArt News for Joomla
+# DevArt News
 
 Professional news widgets package for Joomla 6, designed for editorial,
 magazine, news, and high-performance content websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.6-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.2.7-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -152,7 +152,7 @@ This package installs:
 
 ## Installation
 
-1. Download the latest release ZIP (`pkg_devartnews_v1.2.6.zip`)
+1. Download the latest release ZIP (`pkg_devartnews_v1.2.7.zip`)
 2. Open:
 
 ```text
@@ -184,7 +184,7 @@ System → Extensions → Update
 Update server:
 
 ```text
-https://raw.githubusercontent.com/devartgr/joomla-devart-news/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-news/main/update.xml
 ```
 
 Install or update using the full package ZIP only.
@@ -248,24 +248,18 @@ Not supported:
 
 ## Current Version
 
-**1.2.6**
+**1.2.7**
 
 ---
 
-## Changelog Highlights (1.2.6)
-
-### Fixed
-
-- Language-neutral article/widget generation cache counters (admin ↔ frontend)
-- Symlink-safe legacy cache scrub; permanent thumb-failure skip markers
-- Thumbnail cleanup cursor so expired files beyond the first scan window are cleared
+## Changelog Highlights (1.2.7)
 
 ### Changed
 
-- Widgets Status column uses Joomla published icons
-- `CacheGeneration` extract; behavioural PHPUnit + CI (PHP 8.3/8.4/8.5)
-- Dashboard read-only optional `idx_devart_*` inventory
-- PHPStan/validate auto-detect newest stable Joomla 6.x under `../joomla`
+- First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Full GPL-3.0 license text shipped in the package and every inner extension ZIP
+- Public update metadata points at the `devartgr/devart-news` GitHub repository
+- Administrator dashboard hub cards for GitHub, JED, and Demo
 
 See `CHANGELOG.md` and `changelog.xml` for the full public history.
 
@@ -313,7 +307,7 @@ https://devart.gr
 
 GitHub Repository:
 
-https://github.com/devartgr/joomla-devart-news
+https://github.com/devartgr/devart-news
 
 ---
 
@@ -332,4 +326,7 @@ Maintain proper backups.
 
 ## License
 
-GNU General Public License v3 or later
+GNU General Public License version 3 or later (`GPL-3.0-or-later`)
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+Joomla! is a registered trademark of Open Source Matters, Inc.
