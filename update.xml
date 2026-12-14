@@ -6,16 +6,16 @@
     <element>pkg_devartnews</element>
     <type>package</type>
     <client>site</client>
-    <version>1.2.6</version>
-    <infourl title="DevArt News">https://github.com/devartgr/joomla-devart-news</infourl>
+    <version>1.2.7</version>
+    <infourl title="DevArt News">https://github.com/devartgr/devart-news</infourl>
     <downloads>
-      <downloadurl type="full" format="zip" filename="pkg_devartnews_v1.2.6.zip">https://github.com/devartgr/joomla-devart-news/releases/download/v1.2.6/pkg_devartnews_v1.2.6.zip</downloadurl>
+      <downloadurl type="full" format="zip" filename="pkg_devartnews_v1.2.7.zip">https://github.com/devartgr/devart-news/releases/download/v1.2.7/pkg_devartnews_v1.2.7.zip</downloadurl>
     </downloads>
-    <sha256>3ac9319a196981028c5857bafda6f94f8e1d6c087ecb73daa76de71038264ba1</sha256>
+    <sha256>4748574bec7dc8339ca958c12799b094f8fdc075fafd79bcccb741641fc89bcb</sha256>
     <tags>
       <tag>stable</tag>
     </tags>
-    <changelogurl>https://raw.githubusercontent.com/devartgr/joomla-devart-news/main/changelog.xml</changelogurl>
+    <changelogurl>https://raw.githubusercontent.com/devartgr/devart-news/main/changelog.xml</changelogurl>
     <targetplatform name="joomla" version="6.*"/>
     <php_minimum>8.3.0</php_minimum>
     <maintainer>Kostas Stathopoulos</maintainer>
